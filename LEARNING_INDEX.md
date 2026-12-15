@@ -126,7 +126,7 @@ These retain course artifacts and learning history. The VM lab is documented as 
 
 ## Portfolio navigation
 
-- [Portfolio site](https://jfrance167.github.io/) · [Site source](https://github.com/jfrance167/jfrance167.github.io) — Selected projects and their evidence.
+- [Portfolio site source](https://github.com/jfrance167/jfrance167.github.io) — Source files for the project showcase.
 - [jfrance167](https://github.com/jfrance167/jfrance167) — Cybersecurity, networking, and systems administration portfolio — Jacob Franciosa.
 
 ## Evidence and attribution
