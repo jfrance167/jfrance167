@@ -2,7 +2,7 @@
 
 ### Cybersecurity • Networking • Systems Administration
 
- Alfred State cybersecurity graduate who enjoys building labs, troubleshooting systems, and helping create solutions.
+I build security labs and troubleshoot networks. I use synthetic data and recorded lab results to show what my tools can detect and where the evidence stops.
 
 - **Education:** A.A.S. in Computer Information Systems (2025); B.T. in Cybersecurity expected December 2026, with a minor in Network Administration.
 - **Hands-on experience:** Windows and Linux labs, Proxmox virtualization, VLAN segmentation, OPNsense, Active Directory, and endpoint administration.
@@ -13,18 +13,18 @@
 
 ## Start with these projects
 
-| Project | What it demonstrates | Evidence to explore |
+| Project | Engineering decision | Evidence |
 | --- | --- | --- |
-| [Firewall hardening](https://github.com/jfrance167/firewall-hardening-lab) | Linux nftables, scoped rollback, and before/after service exposure | [Sanitized VM results](https://github.com/jfrance167/firewall-hardening-lab/blob/main/reports/firewall-validation-report.md) |
-| [Phishing triage toolkit](https://github.com/jfrance167/automated-phishing-triage-toolkit) | Python email parsing, explainable scoring, and optional reputation enrichment | [Synthetic triage report](https://github.com/jfrance167/automated-phishing-triage-toolkit/blob/main/samples/reports/credential-harvest.md) |
-| [SIEM detection engineering](https://github.com/jfrance167/siem-detection-engineering-lab) | Multi-source event correlation and ATT&CK-mapped alerts | [Recorded local validation](https://github.com/jfrance167/siem-detection-engineering-lab/blob/main/VALIDATION.md) |
-| [SIEM logging pipeline](https://github.com/jfrance167/siem-logging-pipeline) | Grafana Alloy → Loki → Grafana, LogQL, and ingestion verification | [Live lab screenshots](https://github.com/jfrance167/siem-logging-pipeline#live-lab-evidence) |
-| [Ransomware incident response](https://github.com/jfrance167/ransomware-incident-response-lab) | Synthetic attack-chain correlation and benign-control comparison | [Lab report](https://github.com/jfrance167/ransomware-incident-response-lab/blob/main/LAB_REPORT.md) |
-| [Vulnerability management](https://github.com/jfrance167/vulnerability-management-lab) | Contextual prioritization, remediation targets, and closure evidence | [Simulated verification results](https://github.com/jfrance167/vulnerability-management-lab/blob/main/reports/remediation_verification.md) |
+| [Phishing triage toolkit](https://github.com/jfrance167/automated-phishing-triage-toolkit) | Inspect a synthetic email offline. Scoring rules flag indicators for human review. | [Inspect the findings for a synthetic email](https://github.com/jfrance167/automated-phishing-triage-toolkit/blob/main/samples/reports/credential-harvest.md) |
+| [SIEM logging pipeline](https://github.com/jfrance167/siem-logging-pipeline) | Replay synthetic sign-ins through Alloy and Loki. Counts reflect a rolling window in a local lab. | [Compare the local dashboard and query results](https://github.com/jfrance167/siem-logging-pipeline#live-lab-evidence) |
+| [AWS CloudTrail and IAM detection](https://github.com/jfrance167/aws-cloudtrail-iam-detection-lab) | Model cloud detections with Terraform and synthetic events before deployment. | [Review the validation checklist](https://github.com/jfrance167/aws-cloudtrail-iam-detection-lab/blob/main/VALIDATION.md) · Live AWS delivery remains unverified. |
 
-## Cloud-security design
+### More projects
 
-[**AWS CloudTrail / IAM Detection Lab**](https://github.com/jfrance167/aws-cloudtrail-iam-detection-lab) combines Terraform, event patterns, investigation queries, and synthetic fixtures. Local validation is documented; **no AWS deployment or live AWS alert delivery has been verified**. See the [validation record](https://github.com/jfrance167/aws-cloudtrail-iam-detection-lab/blob/main/VALIDATION.md).
+- [Firewall hardening](https://github.com/jfrance167/firewall-hardening-lab/blob/main/reports/firewall-validation-report.md) shows the before-and-after results of a controlled VM exercise.
+- [Detection engineering](https://github.com/jfrance167/siem-detection-engineering-lab/blob/main/VALIDATION.md) traces 23 synthetic events to seven alerts.
+- [Incident response](https://github.com/jfrance167/ransomware-incident-response-lab/blob/main/LAB_REPORT.md) compares a modeled incident with a benign control.
+- [Vulnerability management](https://github.com/jfrance167/vulnerability-management-lab/blob/main/reports/remediation_verification.md) shows how simulated findings are tracked through closure.
 
 ## How to read this portfolio
 

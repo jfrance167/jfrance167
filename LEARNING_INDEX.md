@@ -19,6 +19,7 @@ A route through my public projects, organized by subject. Start with the feature
 
 ## Networking and protocols
 
+- [ipv4-subnet-calculator](https://github.com/jfrance167/ipv4-subnet-calculator) — Compute address ranges in the CLI or desktop window, including point-to-point and single-host examples.
 - [firewall-hardening-lab](https://github.com/jfrance167/firewall-hardening-lab) — Isolated Linux firewall-hardening lab with real before/after scans, nftables policy, scoped rollback, evidence validation, and CI.
 - [python-tcp-port-scanner](https://github.com/jfrance167/python-tcp-port-scanner) — Educational Python TCP connect scanner for authorized practice labs with concurrent scanning, service labels, passive banners, randomized order, JSON output, timestamps, and tests.
 - [network-forensics-pcap-lab](https://github.com/jfrance167/network-forensics-pcap-lab) — Synthetic PCAP generation, network intrusion detection, and DFIR investigation lab.
@@ -125,6 +126,7 @@ These retain course artifacts and learning history. The VM lab is documented as 
 
 ## Portfolio navigation
 
+- [Portfolio site source](https://github.com/jfrance167/jfrance167.github.io) — Source files for the project showcase.
 - [jfrance167](https://github.com/jfrance167/jfrance167) — Cybersecurity, networking, and systems administration portfolio — Jacob Franciosa.
 
 ## Evidence and attribution
